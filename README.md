@@ -1,7 +1,5 @@
 # ResearchMind 🔬
-### Multi-Agent Deep Research Orchestrator
-
-ResearchMind is an advanced AI deep research orchestrator that leverages a multi-agent system built on LangChain and LangGraph to perform comprehensive research, scraping, synthesis, and peer review on any technical topic.
+A hands-on practice implementation exploring multi-agent deep research with LangChain and LangGraph. This orchestrator coordinates search, scraping, synthesis, and peer review agents to perform structured research on technical topics.
 
 ---
 
@@ -38,7 +36,7 @@ graph TD
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/multi-agent-deep-research-lc.git
+git clone https://github.com/bkharshit/multi-agent-deep-research-lc.git
 cd multi-agent-deep-research-lc
 ```
 
